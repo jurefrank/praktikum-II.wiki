@@ -1,5 +1,6 @@
 There are some requirements to deploy our service. This deployment tutorial is targeting Docker platform.
 To build on docker you will need docker and docker-compose. Our deployment kind of depends on three images, fr4nk97/praktikum-ii which is our main image. This image is built on latest wildfly image and already deploys project. It deploys from our github repository jurefrank/praktikum-II, from master branch, with Dockerfile which moves parts of build folder to make deployable service. As soon as we push new version to github master branch docker hub automatically builds fr4nk97/praktikum-ii image. We also depend on Watchtower image and container, this is key to automatic deployment as it pulls new latest image and applies it to current container. Last but not least we use docker-compose.yml for defining our mongodb container for storing users to be able to login and register.
+Our docker hub repo: https://hub.docker.com/r/fr4nk97/praktikum-ii/
 
 Instructions:
 1. docker pull v2tec/watchtower
