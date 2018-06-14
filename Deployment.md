@@ -16,7 +16,9 @@ docker attach <container>
 docker exec -u 0 -it <container> <cmd>
 Sequence to leave docker container without stoping it CTRL+P, CTRL+Q
 
+
 !!!Very important!!!
+
 Server must have configured host file which is either located in bin folder or in same folder as ../wildfly one folder infront of wildfly folder. Host file is read row by row. First row IP ADDRESS, second row PORT, if necessary third row for USERNAME and fourth for PASSWORD. Note host file is legit only if it has 2 or 4 rows.
 
 Example of host file:
